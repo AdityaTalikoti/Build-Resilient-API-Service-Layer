@@ -59,3 +59,5 @@ VITE_API_BASE_URL=https://fakestoreapi.com
 > "Interceptors are your superpower. Set it once, forget it forever. No more copy-pasting headers."
 
 > "Your components should be embarrassingly simple. If a component knows what `Authorization` means, something's wrong."
+
+I have completed this task
